@@ -1,0 +1,1 @@
+-preproccmd "gcc -E -x c" -perfconf codeCfg.json -outf my_cms_lab -outfdir ../defaultGroup/bin/ ../defaultGroup/data_plane.npc ../defaultGroup/control_plane.npc ../defaultGroup/parser.npc ../defaultGroup/tables.npc

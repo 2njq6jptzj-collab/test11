@@ -1,0 +1,230 @@
+{
+    "table_loc": {
+        "BankGroupInfo": [
+            {
+                "bankGroupId": 1,
+                "bankNum": 2,
+                "copyNum": 1,
+                "tables": [
+                    "DFX"
+                ]
+            },
+            {
+                "bankGroupId": 2,
+                "bankNum": 1,
+                "copyNum": 1,
+                "tables": [
+                    "LMEM_QID_NEW_CAPTURE1",
+                    "LMEM_QID_NEW_CAPTURE2",
+                    "LMEM_QID_NEW_CAPTURE3",
+                    "LMEM_QID_NEW_CAPTURE4",
+                    "cms_row0",
+                    "cms_row1",
+                    "cms_row2",
+                    "debug_counter",
+                    "DFX_EXCP",
+                    "DFX_EMEM_RBA_TEST",
+                    "DFX_EMEM_TBL"
+                ]
+            }
+        ],
+        "TableInfo": [
+            {
+                "capacity": [
+                    10485760
+                ],
+                "name": "DFX",
+                "opPorts": [
+                    5,
+                    5,
+                    6
+                ],
+                "search": [
+                    16
+                ]
+            },
+            {
+                "capacity": [
+                    256
+                ],
+                "name": "DFX_EMEM_RBA_TEST",
+                "opPorts": [
+                    5,
+                    6,
+                    5
+                ],
+                "search": [
+                    14
+                ]
+            },
+            {
+                "capacity": [
+                    1024
+                ],
+                "name": "DFX_EMEM_TBL",
+                "opPorts": [
+                    6,
+                    5,
+                    6
+                ],
+                "search": [
+                    14
+                ]
+            },
+            {
+                "capacity": [
+                    51200
+                ],
+                "name": "DFX_EXCP",
+                "opPorts": [
+                    6,
+                    5,
+                    6
+                ],
+                "search": [
+                    14
+                ]
+            },
+            {
+                "capacity": [
+                    128
+                ],
+                "name": "DFX_LMEM_BURST_TEST",
+                "opPorts": [
+                    14,
+                    14,
+                    14
+                ],
+                "search": [
+                    13
+                ]
+            },
+            {
+                "capacity": [
+                    32
+                ],
+                "name": "DFX_LMEM_RBA_TEST",
+                "opPorts": [
+                    14,
+                    14,
+                    14
+                ],
+                "search": [
+                    13
+                ]
+            },
+            {
+                "capacity": [
+                    8192
+                ],
+                "name": "LMEM_QID_NEW_CAPTURE1",
+                "opPorts": [
+                    5,
+                    5,
+                    5
+                ],
+                "search": [
+                    14
+                ]
+            },
+            {
+                "capacity": [
+                    8192
+                ],
+                "name": "LMEM_QID_NEW_CAPTURE2",
+                "opPorts": [
+                    6,
+                    5,
+                    5
+                ],
+                "search": [
+                    14
+                ]
+            },
+            {
+                "capacity": [
+                    8192
+                ],
+                "name": "LMEM_QID_NEW_CAPTURE3",
+                "opPorts": [
+                    5,
+                    5,
+                    5
+                ],
+                "search": [
+                    14
+                ]
+            },
+            {
+                "capacity": [
+                    8192
+                ],
+                "name": "LMEM_QID_NEW_CAPTURE4",
+                "opPorts": [
+                    5,
+                    5,
+                    5
+                ],
+                "search": [
+                    14
+                ]
+            },
+            {
+                "capacity": [
+                    65536
+                ],
+                "name": "cms_row0",
+                "opPorts": [
+                    6,
+                    5,
+                    6
+                ],
+                "search": [
+                    14
+                ]
+            },
+            {
+                "capacity": [
+                    65536
+                ],
+                "name": "cms_row1",
+                "opPorts": [
+                    5,
+                    5,
+                    6
+                ],
+                "search": [
+                    14
+                ]
+            },
+            {
+                "capacity": [
+                    65536
+                ],
+                "name": "cms_row2",
+                "opPorts": [
+                    6,
+                    6,
+                    6
+                ],
+                "search": [
+                    14
+                ]
+            },
+            {
+                "capacity": [
+                    512
+                ],
+                "name": "debug_counter",
+                "opPorts": [
+                    6,
+                    5,
+                    6
+                ],
+                "search": [
+                    14
+                ]
+            }
+        ]
+    }
+}

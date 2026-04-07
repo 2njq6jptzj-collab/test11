@@ -1,0 +1,72 @@
+/*
+ * Copyright (c) Thor 2024. All rights reserved.
+ * Description：Simple parser
+ */
+
+#include "lib/headers.h"
+#include "types.h"
+
+@parser void parse_ethernet() {
+    _extract(ethernet);
+    return switch(ethernet.ether_type)
+    {
+        case ETHERTYPE_VLAN:
+            parse_vlan1;
+        case ETHERTYPE_IPV4:
+            parse_ipv4;
+        default:
+            accept;
+    }
+}
+
+@parser void parse_vlan1()
+{
+    _extract(vlan1);
+    return switch(vlan1.ether_type)
+    {
+        case ETHERTYPE_VLAN:
+            parse_vlan2;
+        case ETHERTYPE_IPV4:
+            parse_ipv4;
+        default:
+            accept;
+    }
+}
+
+@parser void parse_vlan2()
+{
+    _extract(vlan2);
+    return switch(vlan2.ether_type)
+    {
+        case ETHERTYPE_IPV4:
+            parse_ipv4;
+        default:
+            accept;
+    }
+}
+
+@parser void parse_ipv4()
+{
+    _extract(ipv4);
+    return switch(ipv4.protocol)
+    {
+        case IP_PROTOCOL_TCP:
+            parse_tcp;
+        case IP_PROTOCOL_UDP:
+            parse_udp;
+        default:
+            accept;
+    }
+}
+
+@parser void parse_tcp()
+{
+    _extract(tcp);
+    return accept;
+}
+
+@parser void parse_udp()
+{
+    _extract(udp);
+    return accept;
+}

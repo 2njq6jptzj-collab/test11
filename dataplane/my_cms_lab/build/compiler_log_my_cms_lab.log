@@ -1,0 +1,325 @@
+esn FA163E2C849B verify success, license active
+Compiling -preproccmd "gcc -E -x c" -perfconf codeCfg.json -outf my_cms_lab -outfdir ../defaultGroup/bin/ ../defaultGroup/data_plane.npc ../defaultGroup/control_plane.npc ../defaultGroup/parser.npc ../defaultGroup/tables.npc
+we have 14 tables(tbl:0, counter:4
+DFX: tableType(0), counterType(0), keysLength(0), responseLength(128), ims_capacity(0xa00000), ems_capacity(0xa00000), port info (0, 1, 2, 3, 5, 6, 7, 9, 11, 12, 13, 14)
+LMEM_QID_NEW_CAPTURE1: tableType(5), counterType(0), keysLength(0), responseLength(64), ims_capacity(0x1000), ems_capacity(0x2000), port info (0, 1, 2, 3, 5, 6, 7, 9, 11, 12, 13, 14)
+LMEM_QID_NEW_CAPTURE2: tableType(5), counterType(0), keysLength(0), responseLength(64), ims_capacity(0x1000), ems_capacity(0x2000), port info (0, 1, 2, 3, 5, 6, 7, 9, 11, 12, 13, 14)
+LMEM_QID_NEW_CAPTURE3: tableType(5), counterType(0), keysLength(0), responseLength(64), ims_capacity(0x1000), ems_capacity(0x2000), port info (0, 1, 2, 3, 5, 6, 7, 9, 11, 12, 13, 14)
+LMEM_QID_NEW_CAPTURE4: tableType(5), counterType(0), keysLength(0), responseLength(64), ims_capacity(0x1000), ems_capacity(0x2000), port info (0, 1, 2, 3, 5, 6, 7, 9, 11, 12, 13, 14)
+cms_row0: tableType(4), counterType(0), keysLength(0), responseLength(0), ims_capacity(0x4000), ems_capacity(0x10000), port info (0, 1, 2, 3, 5, 6, 7, 9, 11, 12, 13, 14)
+cms_row1: tableType(4), counterType(0), keysLength(0), responseLength(0), ims_capacity(0x4000), ems_capacity(0x10000), port info (0, 1, 2, 3, 5, 6, 7, 9, 11, 12, 13, 14)
+cms_row2: tableType(4), counterType(0), keysLength(0), responseLength(0), ims_capacity(0x4000), ems_capacity(0x10000), port info (0, 1, 2, 3, 5, 6, 7, 9, 11, 12, 13, 14)
+debug_counter: tableType(4), counterType(0), keysLength(0), responseLength(0), ims_capacity(0x80), ems_capacity(0x200), port info (0, 1, 2, 3, 5, 6, 7, 9, 11, 12, 13, 14)
+DFX_EXCP: tableType(0), counterType(0), keysLength(0), responseLength(128), ims_capacity(0xc800), ems_capacity(0xc800), port info (0, 1, 2, 3, 5, 6, 7, 9, 11, 12, 13, 14)
+DFX_LMEM_RBA_TEST: tableType(0), counterType(0), keysLength(0), responseLength(128), ims_capacity(0x20), ems_capacity(0x100), port info (0, 1, 2, 3, 5, 6, 7, 9, 11, 12, 13, 14)
+DFX_EMEM_RBA_TEST: tableType(0), counterType(0), keysLength(0), responseLength(128), ims_capacity(0x20), ems_capacity(0x100), port info (0, 1, 2, 3, 5, 6, 7, 9, 11, 12, 13, 14)
+DFX_EMEM_TBL: tableType(0), counterType(0), keysLength(0), responseLength(128), ims_capacity(0x400), ems_capacity(0x400), port info (0, 1, 2, 3, 5, 6, 7, 9, 11, 12, 13, 14)
+DFX_LMEM_BURST_TEST: tableType(0), counterType(0), keysLength(0), responseLength(128), ims_capacity(0x80), ems_capacity(0x100), port info (0, 1, 2, 3, 5, 6, 7, 9, 11, 12, 13, 14)
+m_x:m_variableNum:336
+m_y:m_variableNum:1128
+m_z:m_variableNum:13440
+m_u:m_variableNum:13636
+m_v:m_variableNum:13692
+m_r:m_variableNum:13748
+m_w:m_variableNum:13844
+m_p:m_variableNum:15380
+m_s:m_variableNum:15394
+m_t:m_variableNum:15898
+m_h:m_variableNum:15970
+m_f:m_variableNum:16090
+QiuQi: Integer programming solver version 2.0 build QiuQi V100R002C00B031
+[2024-03-01-00:00:02.044.552][IPSolver][INFO][OptOption.cpp:202] SetStringOption success, algorithm=binary
+========================
+  Problem Statistics
+========================
+File Location : table_mapping.lp
+Optimal       : Yes
+Reading Time  : 0.21738
+Origin Problem: 
+    Variables    : 53026
+    Constraints  : 10482
+
+=========================
+  Presolve Statistics
+=========================
+Presolve Time: 0.06878
+Presolve Loop: 2
+After Presolve:
+    Variables    : 19834
+    Constraints  : 6749
+
+=======================
+  Solve Information
+=======================
+Running Time         Stage         Objective Value             Lower Bound               Gap
+  0.781210            TS               325882916                       0                1.000000
+  1.579540            TS               325880868                       0                1.000000
+  1.685181            TS               325880356                       0                1.000000
+  1.752434            TS               325879844                       0                1.000000
+  1.807600            TS               325879332                       0                1.000000
+  1.860596            TS               325878820                       0                1.000000
+  1.911513            TS               325878804                       0                1.000000
+  2.261220            TS                26205716                       0                1.000000
+  2.294506            TS                26203668                       0                1.000000
+  2.345960            TS                26197268                       0                1.000000
+  2.405112            TS                26195220                       0                1.000000
+ 15.083301            TS                26195220                26195220                0.000000
+
+==================
+  Solve Result
+==================
+Solve Time     : 15.163846
+Iteration Count: TS 3111, HS 0
+Objective ID               Solve Status           Best Objective Value           Best Lower Bound          Best Gap
+         0                    OPTIMAL                   26195220                   26195220                0.000000
+====> Solving status is OPTIMAL
+get solustion with 53026 variable and 53026 result.
+result:OPTIMAL:2
+table(10) DFX_LMEM_RBA_TEST put into IMS 13 take 32
+table(13) DFX_LMEM_BURST_TEST put into IMS 13 take 128
+table(0) DFX put into EMS 2 take 10485760
+table(1) LMEM_QID_NEW_CAPTURE1 put into EMS 0 take 8192
+table(2) LMEM_QID_NEW_CAPTURE2 put into EMS 0 take 8192
+table(3) LMEM_QID_NEW_CAPTURE3 put into EMS 0 take 8192
+table(4) LMEM_QID_NEW_CAPTURE4 put into EMS 0 take 8192
+table(5) cms_row0 put into EMS 0 take 65536
+table(6) cms_row1 put into EMS 0 take 65536
+table(7) cms_row2 put into EMS 0 take 65536
+table(8) debug_counter put into EMS 0 take 512
+table(9) DFX_EXCP put into EMS 0 take 51200
+table(11) DFX_EMEM_RBA_TEST put into EMS 0 take 256
+table(12) DFX_EMEM_TBL put into EMS 0 take 1024
+table(0) DFX put into group 1 take 0xa00000
+table(1) LMEM_QID_NEW_CAPTURE1 put into group 2 take 0x2000
+table(2) LMEM_QID_NEW_CAPTURE2 put into group 2 take 0x2000
+table(3) LMEM_QID_NEW_CAPTURE3 put into group 2 take 0x2000
+table(4) LMEM_QID_NEW_CAPTURE4 put into group 2 take 0x2000
+table(5) cms_row0 put into group 2 take 0x10000
+table(6) cms_row1 put into group 2 take 0x10000
+table(7) cms_row2 put into group 2 take 0x10000
+table(8) debug_counter put into group 2 take 0x200
+table(9) DFX_EXCP put into group 2 take 0xc800
+table(11) DFX_EMEM_RBA_TEST put into group 2 take 0x100
+table(12) DFX_EMEM_TBL put into group 2 take 0x400
+bank group 1 has 2 banks
+bank group 2 has 1 banks
+bank group 1 has total 2 banks
+bank group 2 has total 1 banks
+bank group 1 has 1 phy banks and 2 phy bank group
+bank group 2 has 1 phy banks and 1 phy bank group
+table(0) DFX read request use port 5
+table(0) DFX write request use port 5
+table(0) DFX modify request use port 6
+table(1) LMEM_QID_NEW_CAPTURE1 read request use port 5
+table(1) LMEM_QID_NEW_CAPTURE1 write request use port 5
+table(1) LMEM_QID_NEW_CAPTURE1 modify request use port 5
+table(2) LMEM_QID_NEW_CAPTURE2 read request use port 6
+table(2) LMEM_QID_NEW_CAPTURE2 write request use port 5
+table(2) LMEM_QID_NEW_CAPTURE2 modify request use port 5
+table(3) LMEM_QID_NEW_CAPTURE3 read request use port 5
+table(3) LMEM_QID_NEW_CAPTURE3 write request use port 5
+table(3) LMEM_QID_NEW_CAPTURE3 modify request use port 5
+table(4) LMEM_QID_NEW_CAPTURE4 read request use port 5
+table(4) LMEM_QID_NEW_CAPTURE4 write request use port 5
+table(4) LMEM_QID_NEW_CAPTURE4 modify request use port 5
+table(5) cms_row0 read request use port 6
+table(5) cms_row0 write request use port 5
+table(5) cms_row0 modify request use port 6
+table(6) cms_row1 read request use port 5
+table(6) cms_row1 write request use port 5
+table(6) cms_row1 modify request use port 6
+table(7) cms_row2 read request use port 6
+table(7) cms_row2 write request use port 6
+table(7) cms_row2 modify request use port 6
+table(8) debug_counter read request use port 6
+table(8) debug_counter write request use port 5
+table(8) debug_counter modify request use port 6
+table(9) DFX_EXCP read request use port 6
+table(9) DFX_EXCP write request use port 5
+table(9) DFX_EXCP modify request use port 6
+table(10) DFX_LMEM_RBA_TEST read request use port 14
+table(10) DFX_LMEM_RBA_TEST write request use port 14
+table(10) DFX_LMEM_RBA_TEST modify request use port 14
+table(11) DFX_EMEM_RBA_TEST read request use port 5
+table(11) DFX_EMEM_RBA_TEST write request use port 6
+table(11) DFX_EMEM_RBA_TEST modify request use port 5
+table(12) DFX_EMEM_TBL read request use port 6
+table(12) DFX_EMEM_TBL write request use port 5
+table(12) DFX_EMEM_TBL modify request use port 6
+table(13) DFX_LMEM_BURST_TEST read request use port 14
+table(13) DFX_LMEM_BURST_TEST write request use port 14
+table(13) DFX_LMEM_BURST_TEST modify request use port 14
+bank group 1 in ems 2 use 2 physical address table
+bank group 2 in ems 0 use 1 physical address table
+bank group 64 has one copy in hpp 0 virtual vault 1 with vbkId 0
+bank group 65 has one copy in hpp 1 virtual vault 1 with vbkId 0
+bank group 66 has one copy in hpp 3 virtual vault 1 with vbkId 0
+find a solution for table mapping.
+bank group 66 ems 0 logical start addr [0x1000000:0x10450ff] 
+cms_row1 logical start addr [0x1000000:0x100ffff] 
+LMEM_QID_NEW_CAPTURE1 logical start addr [0x1010000:0x1011fff] 
+LMEM_QID_NEW_CAPTURE3 logical start addr [0x1012000:0x1013fff] 
+LMEM_QID_NEW_CAPTURE4 logical start addr [0x1014000:0x1015fff] 
+DFX_EMEM_RBA_TEST logical start addr [0x1016000:0x10160ff] 
+DFX_EMEM_BURST_TEST1 logical start addr [0x1016100:0x10162ff] 
+cms_row0 logical start addr [0x1016300:0x10262ff] 
+cms_row2 logical start addr [0x1026300:0x10362ff] 
+debug_counter logical start addr [0x1036300:0x10364ff] 
+LMEM_QID_NEW_CAPTURE2 logical start addr [0x1036500:0x10384ff] 
+DFX_EXCP logical start addr [0x1038500:0x1044cff] 
+DFX_EMEM_TBL logical start addr [0x1044d00:0x10450ff] 
+bank group 64 ems 2 logical start addr [0x1045100:0x15452ff] 
+bank group 65 ems 2 logical start addr [0x1545300:0x1a454ff] 
+DFX logical start addr [0x1045100:0x15450ff] [0x1545300:0x1a452ff] 
+DFX_EMEM_BURST_TEST0 logical start addr [0x1545100:0x15451ff] [0x1a45300:0x1a453ff] 
+DFX_LMEM_RBA_TEST logical start addr [0xc80000:0xc8001f] 
+DFX_LMEM_BURST_TEST logical start addr [0xc80020:0xc8009f] 
+ ems 0 logical start addr [0x1000000:0x10450ff] 
+ ems 1 logical start addr [0x0:0x0] 
+ ems 2 logical start addr [0x1045100:0x1a454ff] 
+ ems 3 logical start addr [0x1000000:0x10450ff] 
+table cms_row1 belong to logical bg 2
+table LMEM_QID_NEW_CAPTURE1 belong to logical bg 2
+table LMEM_QID_NEW_CAPTURE3 belong to logical bg 2
+table LMEM_QID_NEW_CAPTURE4 belong to logical bg 2
+table DFX_EMEM_RBA_TEST belong to logical bg 2
+table DFX_EMEM_BURST_TEST1 belong to logical bg 2
+table cms_row0 belong to logical bg 2
+table cms_row2 belong to logical bg 2
+table debug_counter belong to logical bg 2
+table LMEM_QID_NEW_CAPTURE2 belong to logical bg 2
+table DFX_EXCP belong to logical bg 2
+table DFX_EMEM_TBL belong to logical bg 2
+table DFX belong to logical bg 1
+table DFX_EMEM_BURST_TEST0 belong to logical bg 1
+table DFX belong to logical bg 1
+tbl cms_row1 use ems bg=66, ems0 logical start addr(256b)=0x80000, end addr(256b)=0x82287
+tbl DFX use ems bg=64, ems2 logical start addr(256b)=0x82288, end addr(256b)=0xaa297
+tbl DFX use ems bg=65, ems2 logical start addr(256b)=0xaa298, end addr(256b)=0xd22a7
+table DFX_LMEM_RBA_TEST id=10 ims_id=13 type=1 location=0 addr_unit=16 capacity=2 entry_size=4 mc_addr=0x70b00000
+table DFX_LMEM_RBA_TEST id=10 ims_id=13 type=1 location=0 addr_unit=16 capacity=2 entry_size=4 mc_addr=0x70b00000
+table DFX_LMEM_BURST_TEST id=13 ims_id=13 type=1 location=0 addr_unit=16 capacity=8 entry_size=4 mc_addr=0x70b00002
+table LMEM_QID_NEW_CAPTURE1 id=1 ems_id=0 type=1 location=1 addr_unit=16 capacity=512 entry_size=4 mc_addr=0x28400000
+table LMEM_QID_NEW_CAPTURE2 id=2 ems_id=0 type=1 location=1 addr_unit=16 capacity=512 entry_size=4 mc_addr=0x30500000
+table LMEM_QID_NEW_CAPTURE3 id=3 ems_id=0 type=1 location=1 addr_unit=16 capacity=512 entry_size=4 mc_addr=0x28400001
+table LMEM_QID_NEW_CAPTURE4 id=4 ems_id=0 type=1 location=1 addr_unit=16 capacity=512 entry_size=4 mc_addr=0x28400002
+table cms_row0 id=5 ems_id=0 type=1 location=1 addr_unit=16 capacity=4096 entry_size=4 mc_addr=0x30500002
+table cms_row1 id=6 ems_id=0 type=1 location=1 addr_unit=16 capacity=4096 entry_size=4 mc_addr=0x28400004
+table cms_row2 id=7 ems_id=0 type=1 location=1 addr_unit=16 capacity=4096 entry_size=4 mc_addr=0x30500004
+table debug_counter id=8 ems_id=0 type=1 location=1 addr_unit=16 capacity=32 entry_size=4 mc_addr=0x30500006
+table DFX_EXCP id=9 ems_id=0 type=1 location=1 addr_unit=16 capacity=3200 entry_size=4 mc_addr=0x30500007
+table DFX_EXCP id=9 ems_id=0 type=1 location=1 addr_unit=16 capacity=3200 entry_size=4 mc_addr=0x30500007
+table DFX_EMEM_RBA_TEST id=11 ems_id=0 type=1 location=1 addr_unit=16 capacity=2 entry_size=4 mc_addr=0x28400006
+table DFX_EMEM_RBA_TEST id=11 ems_id=0 type=1 location=1 addr_unit=16 capacity=2 entry_size=4 mc_addr=0x28400006
+table DFX_EMEM_TBL id=12 ems_id=0 type=1 location=1 addr_unit=16 capacity=64 entry_size=4 mc_addr=0x30500009
+table DFX_EMEM_BURST_TEST1 id=15 ems_id=0 type=1 location=1 addr_unit=16 capacity=32 entry_size=4 mc_addr=0x28400007
+table DFX id=0 ems_id=2 type=1 location=1 addr_unit=16 capacity=655360 entry_size=4 mc_addr=0x28400008
+table DFX_EMEM_BURST_TEST0 id=14 ems_id=2 type=1 location=1 addr_unit=16 capacity=32 entry_size=4 mc_addr=0x28400009
+EMS0 logical start addr is 0x80000, used size is 0x2288 * 256bit
+EMS1 logical start addr is 0x0, used size is 0x1 * 256bit
+EMS2 logical start addr is 0x82288, used size is 0x50020 * 256bit
+EMS3 logical start addr is 0x80000, used size is 0x2288 * 256bit
+table DFX_LMEM_RBA_TEST use dse11 lat(0): cacheType0 cacheHpaPri0 baseAddrNum=0 baseAddr0=0x64000 baseAddr1=0x0 baseAddr2=0x0 baseAddr3=0x0
+table DFX_LMEM_RBA_TEST use dse11 copId=14 profile=0: tableId=0 pType=1 intgBgCnt0 rmwCmd0 cmdCode0 ncpTableId0 fieldLenth0 saturate0 debug0 ncpFlag0 rawFlag0 entrySize4
+table DFX_LMEM_RBA_TEST use dse11 lat(1): cacheType0 cacheHpaPri0 baseAddrNum=0 baseAddr0=0x64000 baseAddr1=0x0 baseAddr2=0x0 baseAddr3=0x0
+table DFX_LMEM_RBA_TEST write use dse11 copId=14 profile=1: tableId=1 pType=1 intgBgCnt0 rmwCmd0 cmdCode0 ncpTableId0 fieldLenth0 saturate0 debug0 ncpFlag0 rawFlag0 entrySize4
+table DFX_LMEM_BURST_TEST use dse11 lat(2): cacheType0 cacheHpaPri0 baseAddrNum=0 baseAddr0=0x64001 baseAddr1=0x0 baseAddr2=0x0 baseAddr3=0x0
+table DFX_LMEM_BURST_TEST use dse11 copId=14 profile=2: tableId=2 pType=1 intgBgCnt0 rmwCmd0 cmdCode0 ncpTableId0 fieldLenth0 saturate0 debug0 ncpFlag0 rawFlag0 entrySize4
+table LMEM_QID_NEW_CAPTURE1 use dse4 lat(0): cacheType0 cacheHpaPri0 baseAddrNum=0 baseAddr0=0x80800 baseAddr1=0x0 baseAddr2=0x0 baseAddr3=0x0
+table LMEM_QID_NEW_CAPTURE1 use dse4 copId=5 profile=0: tableId0 pType2 qid0 endAddr=0x7ff startAddr=0x0 entrySize4
+table LMEM_QID_NEW_CAPTURE1 use dse4 qid=0 queue_state: threadId0 full0 empty1 tailPtr=0x0 headPtr=0x0 waitNoSema0
+table LMEM_QID_NEW_CAPTURE2 use dse5 lat(0): cacheType0 cacheHpaPri0 baseAddrNum=0 baseAddr0=0x81b28 baseAddr1=0x0 baseAddr2=0x0 baseAddr3=0x0
+table LMEM_QID_NEW_CAPTURE2 use dse5 copId=6 profile=0: tableId0 pType2 qid1 endAddr=0x7ff startAddr=0x0 entrySize4
+table LMEM_QID_NEW_CAPTURE2 use dse5 qid=1 queue_state: threadId0 full0 empty1 tailPtr=0x0 headPtr=0x0 waitNoSema0
+table LMEM_QID_NEW_CAPTURE3 use dse4 lat(1): cacheType0 cacheHpaPri0 baseAddrNum=0 baseAddr0=0x80900 baseAddr1=0x0 baseAddr2=0x0 baseAddr3=0x0
+table LMEM_QID_NEW_CAPTURE3 use dse4 copId=5 profile=1: tableId1 pType2 qid2 endAddr=0x7ff startAddr=0x0 entrySize4
+table LMEM_QID_NEW_CAPTURE3 use dse4 qid=2 queue_state: threadId0 full0 empty1 tailPtr=0x0 headPtr=0x0 waitNoSema0
+table LMEM_QID_NEW_CAPTURE4 use dse4 lat(2): cacheType0 cacheHpaPri0 baseAddrNum=0 baseAddr0=0x80a00 baseAddr1=0x0 baseAddr2=0x0 baseAddr3=0x0
+table LMEM_QID_NEW_CAPTURE4 use dse4 copId=5 profile=2: tableId2 pType2 qid3 endAddr=0x7ff startAddr=0x0 entrySize4
+table LMEM_QID_NEW_CAPTURE4 use dse4 qid=3 queue_state: threadId0 full0 empty1 tailPtr=0x0 headPtr=0x0 waitNoSema0
+table cms_row0 use dse5 lat(1): cacheType0 cacheHpaPri0 baseAddrNum=0 baseAddr0=0x80b18 baseAddr1=0x0 baseAddr2=0x0 baseAddr3=0x0
+table cms_row0 use dse5 copId=6 profile=1: tableId=1 pType=1 intgBgCnt0 rmwCmd0 cmdCode0 ncpTableId0 fieldLenth0 saturate0 debug0 ncpFlag0 rawFlag0 entrySize2
+counter cms_row0 use dse5 copId=6 profile=2: tableId=1 pType=1 intgBgCnt0 rmwCmd0 cmdCode0 ncpTableId0 fieldLenth0 saturate0 debug0 ncpFlag0 rawFlag0 entrySize4
+table cms_row1 use dse4 lat(3): cacheType0 cacheHpaPri0 baseAddrNum=0 baseAddr0=0x80000 baseAddr1=0x0 baseAddr2=0x0 baseAddr3=0x0
+table cms_row1 use dse4 copId=5 profile=3: tableId=3 pType=1 intgBgCnt0 rmwCmd0 cmdCode0 ncpTableId0 fieldLenth0 saturate0 debug0 ncpFlag0 rawFlag0 entrySize2
+counter cms_row1 use dse4 copId=5 profile=4: tableId=3 pType=1 intgBgCnt0 rmwCmd0 cmdCode0 ncpTableId0 fieldLenth0 saturate0 debug0 ncpFlag0 rawFlag0 entrySize4
+table cms_row2 use dse5 lat(2): cacheType0 cacheHpaPri0 baseAddrNum=0 baseAddr0=0x81318 baseAddr1=0x0 baseAddr2=0x0 baseAddr3=0x0
+table cms_row2 use dse5 copId=6 profile=3: tableId=2 pType=1 intgBgCnt0 rmwCmd0 cmdCode0 ncpTableId0 fieldLenth0 saturate0 debug0 ncpFlag0 rawFlag0 entrySize2
+counter cms_row2 use dse5 copId=6 profile=4: tableId=2 pType=1 intgBgCnt0 rmwCmd0 cmdCode0 ncpTableId0 fieldLenth0 saturate0 debug0 ncpFlag0 rawFlag0 entrySize4
+table debug_counter use dse5 lat(3): cacheType0 cacheHpaPri0 baseAddrNum=0 baseAddr0=0x81b18 baseAddr1=0x0 baseAddr2=0x0 baseAddr3=0x0
+table debug_counter use dse5 copId=6 profile=5: tableId=3 pType=1 intgBgCnt0 rmwCmd0 cmdCode0 ncpTableId0 fieldLenth0 saturate0 debug0 ncpFlag0 rawFlag0 entrySize2
+counter debug_counter use dse5 copId=6 profile=6: tableId=3 pType=1 intgBgCnt0 rmwCmd0 cmdCode0 ncpTableId0 fieldLenth0 saturate0 debug0 ncpFlag0 rawFlag0 entrySize4
+table DFX_EXCP use dse5 lat(4): cacheType0 cacheHpaPri0 baseAddrNum=0 baseAddr0=0x81c28 baseAddr1=0x0 baseAddr2=0x0 baseAddr3=0x0
+table DFX_EXCP use dse5 copId=6 profile=7: tableId=4 pType=1 intgBgCnt0 rmwCmd0 cmdCode0 ncpTableId0 fieldLenth0 saturate0 debug0 ncpFlag0 rawFlag1 entrySize4
+table DFX_EXCP use dse4 lat(4): cacheType0 cacheHpaPri0 baseAddrNum=0 baseAddr0=0x81c28 baseAddr1=0x0 baseAddr2=0x0 baseAddr3=0x0
+table DFX_EXCP write use dse4 copId=5 profile=5: tableId=4 pType=1 intgBgCnt0 rmwCmd0 cmdCode0 ncpTableId0 fieldLenth0 saturate0 debug0 ncpFlag0 rawFlag1 entrySize4
+table DFX_EMEM_RBA_TEST use dse4 lat(5): cacheType0 cacheHpaPri0 baseAddrNum=0 baseAddr0=0x80b00 baseAddr1=0x0 baseAddr2=0x0 baseAddr3=0x0
+table DFX_EMEM_RBA_TEST use dse4 copId=5 profile=6: tableId=5 pType=1 intgBgCnt0 rmwCmd0 cmdCode0 ncpTableId0 fieldLenth0 saturate0 debug0 ncpFlag0 rawFlag1 entrySize4
+table DFX_EMEM_RBA_TEST use dse5 lat(5): cacheType0 cacheHpaPri0 baseAddrNum=0 baseAddr0=0x80b00 baseAddr1=0x0 baseAddr2=0x0 baseAddr3=0x0
+table DFX_EMEM_RBA_TEST write use dse5 copId=6 profile=8: tableId=5 pType=1 intgBgCnt0 rmwCmd0 cmdCode0 ncpTableId0 fieldLenth0 saturate0 debug0 ncpFlag0 rawFlag1 entrySize4
+table DFX_EMEM_TBL use dse5 lat(6): cacheType0 cacheHpaPri0 baseAddrNum=0 baseAddr0=0x82268 baseAddr1=0x0 baseAddr2=0x0 baseAddr3=0x0
+table DFX_EMEM_TBL use dse5 copId=6 profile=9: tableId=6 pType=1 intgBgCnt0 rmwCmd0 cmdCode0 ncpTableId0 fieldLenth0 saturate0 debug0 ncpFlag0 rawFlag1 entrySize4
+table DFX_EMEM_BURST_TEST1 use dse4 lat(6): cacheType0 cacheHpaPri0 baseAddrNum=0 baseAddr0=0x80b08 baseAddr1=0x0 baseAddr2=0x0 baseAddr3=0x0
+table DFX_EMEM_BURST_TEST1 use dse4 copId=5 profile=7: tableId=6 pType=1 intgBgCnt0 rmwCmd0 cmdCode0 ncpTableId0 fieldLenth0 saturate0 debug0 ncpFlag0 rawFlag1 entrySize4
+table DFX use dse4 lat(7): cacheType0 cacheHpaPri0 baseAddrNum=1 baseAddr0=0x82288 baseAddr1=0xaa298 baseAddr2=0x0 baseAddr3=0x0
+table DFX use dse4 copId=5 profile=8: tableId=7 pType=1 intgBgCnt0 rmwCmd0 cmdCode0 ncpTableId0 fieldLenth0 saturate0 debug0 ncpFlag0 rawFlag1 entrySize4
+table DFX_EMEM_BURST_TEST0 use dse4 lat(8): cacheType0 cacheHpaPri0 baseAddrNum=1 baseAddr0=0xaa288 baseAddr1=0xd2298 baseAddr2=0x0 baseAddr3=0x0
+table DFX_EMEM_BURST_TEST0 use dse4 copId=5 profile=9: tableId=8 pType=1 intgBgCnt0 rmwCmd0 cmdCode0 ncpTableId0 fieldLenth0 saturate0 debug0 ncpFlag0 rawFlag1 entrySize4
+SMC_EMSC2_PHY_ADDR_TBL0: valid=1 lash=0x0 last=0x5001 pBA=0x08000000, data=0x80000000 08000000 00000000 00005001
+SMC_EMSC2_PHY_ADDR_TBL1: valid=1 lash=0x5002 last=0xa003 pBA=0x18000000, data=0x80000000 18000000 00005002 0000a003
+SMC_EMSC0_PHY_ADDR_TBL0: valid=1 lash=0x0 last=0x450 pBA=0x38000000, data=0x80000000 38000000 00000000 00000450
+table cms_row1 cp_pt para: ramAddr=0x0 entry_num=4096 capacity=0x10000 cpPtByteWidth=4 singleCpPtRam=0x2000000 lat_base=0x80000, base_table is cms_row1 lat_base=0x80000
+dse4 gen cp_pt0: 0x03000000 00000000 00000000 00000000
+table cms_row1 in dse4 use cp_pt=0 cp_pt tableId=3, base table is cms_row1
+table cms_row1 in dse4 ems bg2 use cp_pt=0 ram_addr=0x0000000000000000, cp_pt tableId=3
+table LMEM_QID_NEW_CAPTURE1 cp_pt para: ramAddr=0x10000 entry_num=512 capacity=0x2000 cpPtByteWidth=8 singleCpPtRam=0x4000000 lat_base=0x80800, base_table is cms_row1 lat_base=0x80000
+table LMEM_QID_NEW_CAPTURE1 in dse4 ems bg2 use cp_pt=0 ram_addr=0x0000000000010000, cp_pt tableId=3
+table LMEM_QID_NEW_CAPTURE3 cp_pt para: ramAddr=0x12000 entry_num=512 capacity=0x2000 cpPtByteWidth=8 singleCpPtRam=0x4000000 lat_base=0x80900, base_table is cms_row1 lat_base=0x80000
+table LMEM_QID_NEW_CAPTURE3 in dse4 ems bg2 use cp_pt=0 ram_addr=0x0000000000012000, cp_pt tableId=3
+table LMEM_QID_NEW_CAPTURE4 cp_pt para: ramAddr=0x14000 entry_num=512 capacity=0x2000 cpPtByteWidth=8 singleCpPtRam=0x4000000 lat_base=0x80a00, base_table is cms_row1 lat_base=0x80000
+table LMEM_QID_NEW_CAPTURE4 in dse4 ems bg2 use cp_pt=0 ram_addr=0x0000000000014000, cp_pt tableId=3
+table DFX_EMEM_BURST_TEST1 cp_pt para: ramAddr=0x0 entry_num=32 capacity=0x200 cpPtByteWidth=16 singleCpPtRam=0x8000000 lat_base=0x80b08, base_table is DFX_EMEM_BURST_TEST1 lat_base=0x80b08
+dse4 gen cp_pt1: 0x06008000 00000000 00000000 00000000
+table DFX_EMEM_BURST_TEST1 in dse4 use cp_pt=1 cp_pt tableId=6, base table is DFX_EMEM_BURST_TEST1
+table DFX_EMEM_BURST_TEST1 in dse4 ems bg2 use cp_pt=1 ram_addr=0x0001000000000000, cp_pt tableId=6
+table DFX cp_pt para: ramAddr=0x0 entry_num=655360 capacity=0xa00000 cpPtByteWidth=16 singleCpPtRam=0x8000000 lat_base=0x82288, base_table is DFX lat_base=0x82288
+dse4 gen cp_pt2: 0x07008000 00000000 00000000 00000000
+table DFX in dse4 use cp_pt=2 cp_pt tableId=7, base table is DFX
+table DFX in dse4 ems bg1 use cp_pt=2 ram_addr=0x0002000000000000, cp_pt tableId=7
+table DFX_EMEM_BURST_TEST0 cp_pt para: ramAddr=0xa00000 entry_num=32 capacity=0x200 cpPtByteWidth=16 singleCpPtRam=0x8000000 lat_base=0xaa288, base_table is DFX lat_base=0x82288
+table DFX_EMEM_BURST_TEST0 in dse4 ems bg1 use cp_pt=2 ram_addr=0x0002000000a00000, cp_pt tableId=7
+table cms_row0 cp_pt para: ramAddr=0x0 entry_num=4096 capacity=0x10000 cpPtByteWidth=4 singleCpPtRam=0x2000000 lat_base=0x80b18, base_table is cms_row0 lat_base=0x80b18
+dse5 gen cp_pt0: 0x01000000 00000000 00000000 00000000
+table cms_row0 in dse5 use cp_pt=0 cp_pt tableId=1, base table is cms_row0
+table cms_row0 in dse5 ems bg2 use cp_pt=0 ram_addr=0x0000000000000000, cp_pt tableId=1
+table cms_row2 cp_pt para: ramAddr=0x10000 entry_num=4096 capacity=0x10000 cpPtByteWidth=4 singleCpPtRam=0x2000000 lat_base=0x81318, base_table is cms_row0 lat_base=0x80b18
+table cms_row2 in dse5 ems bg2 use cp_pt=0 ram_addr=0x0000000000010000, cp_pt tableId=1
+table debug_counter cp_pt para: ramAddr=0x20000 entry_num=32 capacity=0x200 cpPtByteWidth=4 singleCpPtRam=0x2000000 lat_base=0x81b18, base_table is cms_row0 lat_base=0x80b18
+table debug_counter in dse5 ems bg2 use cp_pt=0 ram_addr=0x0000000000020000, cp_pt tableId=1
+table LMEM_QID_NEW_CAPTURE2 cp_pt para: ramAddr=0x20200 entry_num=512 capacity=0x2000 cpPtByteWidth=8 singleCpPtRam=0x4000000 lat_base=0x81b28, base_table is cms_row0 lat_base=0x80b18
+table LMEM_QID_NEW_CAPTURE2 in dse5 ems bg2 use cp_pt=0 ram_addr=0x0000000000020200, cp_pt tableId=1
+table DFX_EMEM_TBL cp_pt para: ramAddr=0x0 entry_num=64 capacity=0x400 cpPtByteWidth=16 singleCpPtRam=0x8000000 lat_base=0x82268, base_table is DFX_EMEM_TBL lat_base=0x82268
+dse5 gen cp_pt1: 0x06008000 00000000 00000000 00000000
+table DFX_EMEM_TBL in dse5 use cp_pt=1 cp_pt tableId=6, base table is DFX_EMEM_TBL
+table DFX_EMEM_TBL in dse5 ems bg2 use cp_pt=1 ram_addr=0x0001000000000000, cp_pt tableId=6
+table DFX_LMEM_BURST_TEST cp_pt para: ramAddr=0x0 entry_num=8 capacity=0x80 cpPtByteWidth=16 singleCpPtRam=0x8000000 lat_base=0x64001, base_table is DFX_LMEM_BURST_TEST lat_base=0x64001
+dse11 gen cp_pt0: 0x02000000 00000000 00000000 00000000
+table DFX_LMEM_BURST_TEST in dse11 use cp_pt=0 cp_pt tableId=2, base table is DFX_LMEM_BURST_TEST
+table DFX_LMEM_BURST_TEST in dse11 ims use cp_pt=0 ram_addr=0x0000000000000000, cp_pt tableId=2
+ASE mem_info[0]: baseaddr:0x000000000, location:0, totalbit:0x0, type:0
+ASE mem_info[1]: baseaddr:0x000000000, location:0, totalbit:0x0, type:1
+ASE mem_info[2]: baseaddr:0x000000000, location:0, totalbit:0x0, type:2
+ASE mem_info[3]: baseaddr:0x000000000, location:0, totalbit:0x0, type:3
+ASE mem_info[4]: baseaddr:0x000000000, location:0, totalbit:0x0, type:4
+ASE mem_info[5]: baseaddr:0x000000000, location:0, totalbit:0x0, type:5
+ASE mem_info[6]: baseaddr:0x000000000, location:0, totalbit:0x0, type:6
+ASE mem_info[7]: baseaddr:0x000000000, location:0, totalbit:0x0, type:7
+HeaderUsedTransVis use 9 times
+HeaderUsedTransVis trans 0 times
+Resource usage stats for ../defaultGroup/data_plane.npc ../defaultGroup/control_plane.npc ../defaultGroup/parser.npc ../defaultGroup/tables.npc
+  Instruction remain: 96392
+  GPR byte    remain: 315
+Debug file created: ../defaultGroup/bin/my_cms_lab.dbg
+Binary file created: ../defaultGroup/bin/my_cms_lab.obj
+Warnings: 5
+Errors: 0

@@ -1,0 +1,40 @@
+{
+    "bgThreadInfo" : [
+        {
+            "bgName": "timekeeper",
+            "number" : 1
+        },
+        {
+            "bgName": "scanner_0",
+            "number" : 1
+        },
+        {
+            "bgName": "scanner_1",
+            "number" : 1
+        },
+        {
+            "bgName": "scanner_2",
+            "number" : 1
+        },
+        {
+            "bgName": "scanner_3",
+            "number" : 1
+        },
+        {
+            "bgName": "scanner_4",
+            "number" : 1
+        },
+        {
+            "bgName": "scanner_5",
+            "number" : 1
+        },
+        {
+            "bgName": "scanner_6",
+            "number" : 1
+        },
+        {
+            "bgName": "scanner_7",
+            "number" : 1
+        }
+    ]
+}

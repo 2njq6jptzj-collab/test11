@@ -1,0 +1,11 @@
+/*
+ * Copyright (c) Thor 2024. All rights reserved.
+ * Description：Empty control plane for CMS lab
+ */
+
+#include "lib/npc_arch.h"
+#include "lib/headers.h"
+#include "types.h"
+
+// 我们已经将核心逻辑集中在 data_plane.npc
+// 旧的精确匹配后台上报线程已被清空，避免编译报错

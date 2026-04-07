@@ -1,0 +1,112 @@
+/*
+ * Copyright (c) Thor 2024. All rights reserved.
+ * Description：Count-Min Sketch data plane (Fast-path Elephant Flow Detection)
+ */
+
+#include "lib/npc_arch.h"
+#include "lib/headers.h"
+#include "types.h"
+
+KEYS_S keys;
+
+// 手册 9.3.5.1 中定义的上送 CPU 元数据结构 (若 types.h 中已报重复定义，可将此结构体注释掉)
+struct NP2CP_MD_S {
+    uint<8> InChnnl;
+    uint<4> Priority;
+    uint<4> Len;
+};
+NP2CP_MD_S np2cp;
+
+@control void data_plane() {
+    // 调试计数器：统计收到的总包数
+    npc_counter_add(debug_counter[0], 1);
+
+    // 确保是 IPv4 报文，且解析 L4 端口
+    if(npc_pkt_get_valid(tcp) == 1) {
+        keys.src_port = tcp.src_port;
+        keys.dst_port = tcp.dst_port;
+    } else if(npc_pkt_get_valid(udp) == 1) {
+        keys.src_port = udp.src_port;
+        keys.dst_port = udp.dst_port;
+    } else {
+        drop();
+    }
+
+    // ==========================================
+    // CMS 核心逻辑开始
+    // ==========================================
+
+    // 1. 提取要统计的流特征 (Flow Key)，这里用源 IP 演示
+    uint<32> flow_key = ipv4.src_addr;
+
+    // 2. 准备接收 Hash 结果的变量，及求余除数
+    uint<16> idx0;
+    uint<16> idx1;
+    uint<16> idx2;
+    uint<16> divisor = CMS_WIDTH;
+
+    // 3. 调用硬件 Hash 引擎，分别用 CRC0, CRC1, CRC2 并行计算并求余
+    npc_hash_mod(CRC0, idx0, divisor, flow_key);
+    npc_hash_mod(CRC1, idx1, divisor, flow_key);
+    npc_hash_mod(CRC2, idx2, divisor, flow_key);
+
+    // 4. 原子加法并获取更新后的最新值 (依据手册 9.4.3 提供的重载 API)
+    uint<32> val0;
+    uint<32> val1;
+    uint<32> val2;
+    npc_counter_add(cms_row0[idx0], 1, val0);
+    npc_counter_add(cms_row1[idx1], 1, val1);
+    npc_counter_add(cms_row2[idx2], 1, val2);
+
+    // 5. ALU 并发计算：取 3 个桶里的最小值 (Count-Min 的核心精髓)
+    uint<32> min_val = val0;
+    if (val1 < min_val) {
+        min_val = val1;
+    }
+    if (val2 < min_val) {
+        min_val = val2;
+    }
+
+    // 6. 快路径拦截：大象流精准报警！
+    // (因为我们直接拿到了加1后的最新值，所以严格匹配 50，防止产生中断风暴)
+    if (min_val == 50) {
+        // 命中大象流阈值！单独给它分配一个 debug 计数器
+        npc_counter_add(debug_counter[4], 1); 
+        
+        // 依据手册 9.3.5.1 执行标准上送 CPU 操作
+        npc_intrinsic_tm_metadata.Qindex = 0;
+        np2cp.InChnnl = npc_intrinsic_metadata.InSubChan[7:0];
+        np2cp.Priority = 7; 
+        np2cp.Len = 0; 
+        npc_transinfo_set(np2cp);
+        
+        npc_intrinsic_tm_metadata.OutSubChan = 126; // 126 为固定的 CPU Channel
+        
+        npc_pkt_add_sys_hdr();
+        npc_pkt_deparser();
+        npc_pkt_send();
+        npc_exit(); // 上送后直接结束当前包的处理流，跳过最后的 drop()
+    }
+
+    // ==========================================
+    // CMS 核心逻辑结束
+    // ==========================================
+
+    // 统计处理成功
+    npc_counter_add(debug_counter[3], 1);
+    npc_counter_add(debug_counter[9], 1);
+    
+    // 我们目前只做统计，做完后丢弃报文
+    drop();
+}
+
+@control void drop() {
+    npc_pkt_drop();
+    npc_exit();
+}
+
+@control void report_fatal(uint<8> type) {
+    drop();
+}
+
+NPCProgram(parse_ethernet(), data_plane()) main;

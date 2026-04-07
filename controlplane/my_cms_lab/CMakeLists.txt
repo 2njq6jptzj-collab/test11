@@ -1,0 +1,1 @@
+add_library(${BUILD_SCENARIO} OBJECT debug_process.cpp table_config.cpp)

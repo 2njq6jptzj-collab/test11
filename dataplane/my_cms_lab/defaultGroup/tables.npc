@@ -1,0 +1,14 @@
+/*
+ * Copyright (c) Thor 2024. All rights reserved.
+ * Description：Count-Min Sketch tables
+ */
+
+#include "types.h"
+
+// 抛弃精确匹配表，直接向硬件申请 3 行独立的计数器，充当 CMS 的 d=3 个 Hash 桶 [cite: 43]
+NPCCounter<uint<32>> cms_row0[CMS_WIDTH];
+NPCCounter<uint<32>> cms_row1[CMS_WIDTH];
+NPCCounter<uint<32>> cms_row2[CMS_WIDTH];
+
+// 保留用于系统状态统计的全局计数器 [cite: 43]
+NPCCounter<uint<32>> debug_counter[32];

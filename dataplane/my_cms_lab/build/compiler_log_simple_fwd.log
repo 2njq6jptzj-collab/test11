@@ -1,0 +1,4 @@
+esn FA163E2C849B verify success, license active
+Compiling -preproccmd "gcc -E -x c" -perfconf codeCfg.json -outf my_cms_lab -outfdir ../defaultGroup/bin/ ../defaultGroup/data_plane.npc ../defaultGroup/control_plane.npc ../defaultGroup/parser.npc ../defaultGroup/tables.npc
+Warnings: 0
+Errors: 2

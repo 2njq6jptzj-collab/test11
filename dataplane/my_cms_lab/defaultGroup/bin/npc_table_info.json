@@ -1,0 +1,76 @@
+{
+	"timestamp":	"0x65e11a81",
+	"tables":	[{
+			"id":	5,
+			"name":	"cms_row0",
+			"keys_length":	12,
+			"data_length":	32,
+			"size":	4096,
+			"table_type":	"index",
+			"keys":	[{
+					"id":	0,
+					"name":	"counter_index",
+					"bitwidth":	12
+				}],
+			"data":	[{
+					"id":	0,
+					"name":	"counter_data",
+					"bitwidth":	32,
+					"offset":	0
+				}]
+		}, {
+			"id":	6,
+			"name":	"cms_row1",
+			"keys_length":	12,
+			"data_length":	32,
+			"size":	4096,
+			"table_type":	"index",
+			"keys":	[{
+					"id":	0,
+					"name":	"counter_index",
+					"bitwidth":	12
+				}],
+			"data":	[{
+					"id":	0,
+					"name":	"counter_data",
+					"bitwidth":	32,
+					"offset":	0
+				}]
+		}, {
+			"id":	7,
+			"name":	"cms_row2",
+			"keys_length":	12,
+			"data_length":	32,
+			"size":	4096,
+			"table_type":	"index",
+			"keys":	[{
+					"id":	0,
+					"name":	"counter_index",
+					"bitwidth":	12
+				}],
+			"data":	[{
+					"id":	0,
+					"name":	"counter_data",
+					"bitwidth":	32,
+					"offset":	0
+				}]
+		}, {
+			"id":	8,
+			"name":	"debug_counter",
+			"keys_length":	5,
+			"data_length":	32,
+			"size":	32,
+			"table_type":	"index",
+			"keys":	[{
+					"id":	0,
+					"name":	"counter_index",
+					"bitwidth":	5
+				}],
+			"data":	[{
+					"id":	0,
+					"name":	"counter_data",
+					"bitwidth":	32,
+					"offset":	0
+				}]
+		}]
+}
